@@ -101,7 +101,7 @@ function createTopicResourceLinks(identifiers: string[], references: any = {}): 
 /**
  * Create resource links from HTML topic elements
  */
-function createHtmlTopicResourceLinks($: cheerio.CheerioAPI, topicElements: cheerio.Cheerio): ResourceLink[] {
+function createHtmlTopicResourceLinks($: cheerio.CheerioAPI, topicElements: cheerio.Cheerio<any>): ResourceLink[] {
   const resourceLinks: ResourceLink[] = [];
 
   topicElements.each((_j: number, topicItem: any) => {
